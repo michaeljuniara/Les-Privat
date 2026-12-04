@@ -1,0 +1,124 @@
+/* signin */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    height:100vh;
+    background:#f5f7fb;
+}
+
+.logo{
+    position:absolute;
+    top:30px;
+    left:40px;
+
+    font-size:28px;
+    font-weight:bold;
+    color:#2c3e50;
+}
+
+.container{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.login-card{
+    width:400px;
+    background:white;
+    padding:40px;
+    border-radius:15px;
+    box-shadow:0 5px 20px rgba(0,0,0,0.1);
+    text-align:center;
+}
+
+.login-card h1{
+    margin-bottom:30px;
+    color:#2c3e50;
+}
+
+.login-card input{
+    width:100%;
+    padding:14px;
+    margin-bottom:15px;
+    border:1px solid #ddd;
+    border-radius:8px;
+    font-size:15px;
+}
+
+.login-card button{
+    width:100%;
+    padding:14px;
+    border:none;
+    border-radius:8px;
+    background:#2563eb;
+    color:white;
+    font-size:16px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.login-card button:hover{
+    background:#1d4ed8;
+}
+
+.login-card p{
+    margin-top:20px;
+    color:#666;
+}
+
+.login-card a{
+    text-decoration:none;
+    color:#2563eb;
+    font-weight:bold;
+}
+
+/* signup pilih role */
+.login-card select{
+    width:100%;
+    padding:14px;
+    margin-bottom:15px;
+    border:1px solid #ddd;
+    border-radius:8px;
+    font-size:15px;
+    background:white;
+}
+
+/* --- Tambahan Khusus Form Pendaftaran Murid Dinamis --- */
+.student-fields {
+    display: none; /* Menyembunyikan box secara default */
+    margin-top: 15px;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background-color: #f9f9f9;
+    text-align: left;
+}
+
+.student-fields label {
+    font-size: 14px;
+    display: block;
+    margin-bottom: 5px;
+    color: #2c3e50;
+    font-weight: bold;
+}
+
+.student-fields select {
+    margin-bottom: 12px;
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    background: white;
+}
+
+/* Memastikan tombol continue berjarak rapi setelah box muncul */
+.login-card form button[type="submit"] {
+    margin-top: 10px;
+}

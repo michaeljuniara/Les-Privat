@@ -60,7 +60,7 @@ if($updateSlot && $updateJadwal)
 
     alert('Jadwal berhasil diperbarui');
 
-    window.location='kelolaGuru.php';
+    window.location='guruAdmin.php';
 
     </script>
     ";
