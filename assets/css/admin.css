@@ -1,0 +1,274 @@
+body{
+    margin:0;
+    font-family:Segoe UI,sans-serif;
+    background:#f5f7fb;
+}
+
+.container{
+    padding:20px;
+    padding-bottom:100px;
+}
+
+.header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.page-subtitle{
+    color:#666;
+}
+
+.page-title{
+    font-size:28px;
+    font-weight:bold;
+}
+
+.profile-icon{
+    width:50px;
+    height:50px;
+    border-radius:50%;
+    background:#4F46E5;
+    color:white;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-weight:bold;
+}
+
+.summary-grid{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:15px;
+    margin-top:25px;
+}
+
+.summary-card{
+    background:white;
+    padding:20px;
+    border-radius:15px;
+    text-align:center;
+    box-shadow:0 2px 8px rgba(0,0,0,.05);
+}
+
+.summary-card h3{
+    color:#4F46E5;
+    font-size:24px;
+}
+
+.section-title{
+    margin-top:30px;
+    margin-bottom:15px;
+}
+
+.action-container{
+    display:flex;
+    justify-content:space-between;
+}
+
+.action-item{
+    text-decoration:none;
+    color:black;
+    text-align:center;
+}
+
+.action-btn{
+    width:60px;
+    height:60px;
+    border-radius:50%;
+    background:#4F46E5;
+    color:white;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:24px;
+    margin:auto;
+}
+
+.action-label{
+    margin-top:8px;
+}
+
+.card{
+    background:white;
+    padding:20px;
+    border-radius:15px;
+    box-shadow:0 2px 8px rgba(0,0,0,.05);
+}
+
+.card-title{
+    font-weight:bold;
+}
+
+.mt-30{
+    margin-top:30px;
+}
+
+.footer-nav{
+    position:fixed;
+    bottom:0;
+    width:100%;
+    background:white;
+    display:flex;
+    justify-content:space-around;
+    padding:12px 0;
+    border-top:1px solid #ddd;
+}
+
+.footer-item{
+    text-decoration:none;
+    color:#999;
+    text-align:center;
+    font-size:12px;
+}
+
+.footer-item.active{
+    color:#4F46E5;
+}
+
+.footer-icon{
+    display:block;
+    font-size:20px;
+}
+
+.search-input{
+    width:100%;
+    padding:12px;
+    border:none;
+    border-radius:12px;
+    background:white;
+    box-sizing:border-box;
+    box-shadow:0 2px 8px rgba(0,0,0,.05);
+}
+
+.btn-primary{
+    background:#4F46E5;
+    color:white;
+    border:none;
+    padding:10px 16px;
+    border-radius:10px;
+    cursor:pointer;
+}
+
+.mt-20{
+    margin-top:20px;
+}
+
+.form-group{
+    margin-bottom:20px;
+}
+
+.form-group label{
+    display:block;
+    margin-bottom:8px;
+    font-weight:600;
+}
+
+.form-group input,
+.form-group select{
+    width:100%;
+    padding:12px;
+    border:1px solid #ddd;
+    border-radius:10px;
+}
+
+.btn-danger{
+    background:#ef4444;
+    color:white;
+    border:none;
+    padding:10px 16px;
+    border-radius:10px;
+    cursor:pointer;
+    margin-left:10px;
+}
+
+.profile-section{
+    text-align:center;
+    margin-top:30px;
+}
+
+.profile-big-icon{
+    width:100px;
+    height:100px;
+    border-radius:50%;
+    background:#4F46E5;
+    color:white;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:40px;
+    font-weight:bold;
+    margin:auto;
+}
+
+.role-badge{
+    display:inline-block;
+    margin-top:10px;
+    padding:8px 15px;
+    background:#e0e7ff;
+    color:#4F46E5;
+    border-radius:20px;
+    font-size:14px;
+    font-weight:bold;
+}
+
+.session-card{
+    padding:15px;
+    border:1px solid #ddd;
+    border-radius:10px;
+    margin-top:10px;
+}
+
+.btn-danger{
+    background:#dc2626;
+    color:white;
+    border:none;
+    padding:10px 20px;
+    border-radius:10px;
+    cursor:pointer;
+}
+
+.container{
+    max-width:900px;
+    margin:auto;
+    padding:20px;
+}
+
+.card{
+    background:#fff;
+    border-radius:12px;
+    padding:20px;
+    box-shadow:0 2px 8px rgba(0,0,0,.08);
+}
+
+.mt-20{
+    margin-top:20px;
+}
+
+.page-title{
+    margin-bottom:20px;
+}
+
+.session-card{
+    border:1px solid #ddd;
+    border-radius:10px;
+    padding:15px;
+}
+
+.btn-primary{
+    background:#4F46E5;
+    color:white;
+    border:none;
+    padding:10px 15px;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+.btn-danger{
+    background:#DC2626;
+    color:white;
+    border:none;
+    padding:10px 15px;
+    border-radius:8px;
+    cursor:pointer;
+}
